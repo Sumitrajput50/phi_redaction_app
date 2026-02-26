@@ -1,0 +1,10 @@
+Patient Name: Rahul Sharma
+Date of Birth: 12/05/1995
+Gender: Male
+Phone: +91 9876543210
+Email: rahul.sharma@email.com
+Address: 45 MG Road, Mumbai, Maharashtra 400001
+Aadhar Number: 1234 5678 9012
+Medical Record Number: MRN-458921
+Diagnosis: Type 2 Diabetes
+Insurance ID: INS-90876

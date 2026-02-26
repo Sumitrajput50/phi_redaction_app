@@ -1,0 +1,11 @@
+version: "3.9"
+
+services:
+  phi-app:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: phi_redaction_app
+    ports:
+      - "8000:8000"
+    restart: unless-stopped

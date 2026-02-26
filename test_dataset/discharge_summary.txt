@@ -1,0 +1,19 @@
+Discharge Summary
+
+Patient Name: Amit Kumar
+DOB: 03/03/1975
+Patient ID: PID-778899
+Admission Date: 14/01/2024
+Discharge Date: 20/01/2024
+
+Address: 22 Lake View Apartments, Bangalore 560034
+Phone: +91 9012345678
+Email: amit.kumar@healthmail.com
+
+Primary Diagnosis: Acute Myocardial Infarction
+Treating Physician: Dr. Suresh Rao
+Hospital: City Care Hospital
+
+Prescription:
+- Aspirin 75mg daily
+- Atorvastatin 10mg daily

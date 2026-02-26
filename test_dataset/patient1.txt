@@ -1,0 +1,9 @@
+Patient Name: Priya Verma
+Date of Birth: 22/11/1988
+Phone: +91 9123456780
+Email: priya.verma@gmail.com
+Address: 12 Park Street, New Delhi, 110001
+PAN Number: ABCPV1234K
+Hospital ID: HSP-009812
+Diagnosis: Hypertension
+Emergency Contact: 9988776655
